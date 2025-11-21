@@ -1,0 +1,6 @@
+# xbindkeys configuration for Firefox closer
+# This file maps Ctrl+Space to close all Firefox instances
+
+# Close all Firefox instances with Ctrl+Space
+"bash /home/user/farmer/close_firefox.sh"
+    Control + space
