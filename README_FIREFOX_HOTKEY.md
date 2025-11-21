@@ -1,14 +1,10 @@
 # Firefox Hotkey Closer
 
-Close all Firefox browser instances with a single keyboard shortcut (Ctrl+Z).
-
-## ⚠️ Important Warning
-
-**Ctrl+Z is typically used for "undo" in most applications.** This tool will override that behavior system-wide when active. Consider using a different key combination if this causes conflicts with your workflow.
+Close all Firefox browser instances with a single keyboard shortcut (Ctrl+Space).
 
 ## Features
 
-- 🔥 Instantly close all Firefox instances with Ctrl+Z
+- 🔥 Instantly close all Firefox instances with Ctrl+Space
 - 📝 Logs all actions to `~/.firefox_closer.log` for debugging
 - 🔔 Desktop notifications (if `notify-send` is available)
 - 🚀 Auto-starts on system boot
@@ -49,7 +45,7 @@ Close all Firefox browser instances with a single keyboard shortcut (Ctrl+Z).
 
 ## Usage
 
-1. **Press Ctrl+Z** anywhere on your desktop to close all Firefox instances
+1. **Press Ctrl+Space** anywhere on your desktop to close all Firefox instances
 
 2. **Check logs** (optional):
    ```bash
@@ -58,7 +54,7 @@ Close all Firefox browser instances with a single keyboard shortcut (Ctrl+Z).
 
 ## How It Works
 
-1. **xbindkeys** listens for the Ctrl+Z key combination globally
+1. **xbindkeys** listens for the Ctrl+Space key combination globally
 2. When pressed, it executes `close_firefox.sh`
 3. The script finds all Firefox processes and sends SIGTERM (graceful shutdown)
 4. After 1 second, any remaining processes are force-killed with SIGKILL
@@ -113,7 +109,7 @@ Common key names: `a-z`, `F1-F12`, `Escape`, `Return`, `space`, `Delete`, etc.
 
 ### Conflicts with other applications
 
-If Ctrl+Z conflicts with your workflow:
+If Ctrl+Space conflicts with your workflow (some IDEs use it for autocomplete):
 
 1. Choose a different key combination (see Customization above)
 2. Recommended alternatives:

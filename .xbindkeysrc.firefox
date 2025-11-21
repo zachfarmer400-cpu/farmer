@@ -1,10 +1,6 @@
 # xbindkeys configuration for Firefox closer
-# This file maps Ctrl+Z to close all Firefox instances
+# This file maps Ctrl+Space to close all Firefox instances
 
-# WARNING: Ctrl+Z is normally used for "undo" in many applications
-# This will override that behavior when xbindkeys is running
-# Consider using a different key combination if this causes issues
-
-# Close all Firefox instances with Ctrl+Z
+# Close all Firefox instances with Ctrl+Space
 "bash /home/user/farmer/close_firefox.sh"
-    Control + z
+    Control + space

@@ -1,6 +1,6 @@
 #!/bin/bash
 # Setup script for Firefox hotkey closer
-# This script configures Ctrl+Z to close all Firefox instances
+# This script configures Ctrl+Space to close all Firefox instances
 
 set -e
 
@@ -78,12 +78,11 @@ echo ""
 echo "=== Setup Complete ==="
 echo ""
 echo "IMPORTANT NOTES:"
-echo "• Ctrl+Z will now close ALL Firefox instances"
-echo "• This overrides the normal Ctrl+Z (undo) behavior system-wide"
+echo "• Ctrl+Space will now close ALL Firefox instances"
 echo "• If this causes issues, you can disable it by running: pkill xbindkeys"
 echo "• Logs are written to: ~/.firefox_closer.log"
 echo ""
-echo "To test: Open Firefox and press Ctrl+Z"
+echo "To test: Open Firefox and press Ctrl+Space"
 echo ""
 echo "To disable permanently:"
 echo "  1. Run: pkill xbindkeys"

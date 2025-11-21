@@ -1,6 +1,6 @@
 #!/bin/bash
 # Script to close all Firefox browser instances
-# Triggered by Ctrl+Z hotkey
+# Triggered by Ctrl+Space hotkey
 
 # Log file for debugging
 LOG_FILE="$HOME/.firefox_closer.log"
