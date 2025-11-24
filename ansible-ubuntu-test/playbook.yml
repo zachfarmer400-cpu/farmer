@@ -1,0 +1,16 @@
+---
+# Simple Ansible playbook to test connectivity to Ubuntu server
+# Run from WSL with: ansible-playbook -i inventory.ini playbook.yml
+
+- name: Test Ubuntu Server Connection
+  hosts: ubuntu_servers
+  become: false
+
+  tasks:
+    - name: Print success message
+      ansible.builtin.debug:
+        msg: "This test was successful"
+
+    - name: Display server information
+      ansible.builtin.debug:
+        msg: "Connected to {{ inventory_hostname }} running {{ ansible_distribution | default('Ubuntu') }}"
